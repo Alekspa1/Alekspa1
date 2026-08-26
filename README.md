@@ -10,7 +10,7 @@
 ### 🛠️ Технологический стек и инструменты
 
 - **Языки:** 
-  ![Kotlin](https://shields.io)
+  Kotlin
 - **Архитектура и Асинхронность:** MVVM, Clean Architecture, Coroutines, Kotlin Flow, основы RxJava 2 (Single, Observable, Schedulers)
 - **DI и Jetpack:** Dagger Hilt, Koin, Room DB, WorkManager, Jetpack Navigation, DataStore, Multiplatform Settings
 - **Интерфейс (UI):** Jetpack Compose, Compose Multiplatform, View System (XML, Фрагменты)
